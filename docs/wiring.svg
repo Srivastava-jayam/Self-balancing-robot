@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" font-family="Arial, sans-serif" font-size="14" fill="#222">
+  <rect width="960" height="620" fill="#fff"/>
+
+  <g fill="#f4f6f8" stroke="#444" stroke-width="2">
+    <rect x="30" y="40" width="150" height="70" rx="6"/>
+    <rect x="240" y="40" width="110" height="70" rx="6"/>
+    <rect x="430" y="40" width="150" height="70" rx="6"/>
+    <rect x="60" y="200" width="160" height="90" rx="6"/>
+    <rect x="60" y="310" width="160" height="80" rx="6"/>
+    <rect x="60" y="410" width="160" height="80" rx="6"/>
+    <rect x="370" y="200" width="210" height="290" rx="6"/>
+    <rect x="690" y="200" width="150" height="290" rx="6"/>
+    <rect x="690" y="540" width="110" height="60" rx="6"/>
+    <rect x="820" y="540" width="110" height="60" rx="6"/>
+  </g>
+
+  <g text-anchor="middle" font-weight="bold">
+    <text x="105" y="70">3-cell Li-ion</text>
+    <text x="295" y="80">Switch</text>
+    <text x="505" y="70">5 V regulator</text>
+    <text x="140" y="222">MPU6050</text>
+    <text x="140" y="332">Left encoder</text>
+    <text x="140" y="432">Right encoder</text>
+    <text x="475" y="225">Arduino Nano</text>
+    <text x="765" y="225">TB6612FNG</text>
+    <text x="745" y="575">Left motor</text>
+    <text x="875" y="575">Right motor</text>
+  </g>
+  <text x="105" y="92" text-anchor="middle">11.1 V nominal</text>
+  <text x="440" y="96" font-size="12">IN</text>
+  <text x="570" y="96" font-size="12" text-anchor="end">OUT</text>
+
+  <g fill="none" stroke="#c62828" stroke-width="2.5">
+    <path d="M180 75H240"/>
+    <path d="M350 75H430"/>
+    <path d="M390 75V20H880V250H840"/>
+  </g>
+  <g fill="none" stroke="#ef6c00" stroke-width="2.5">
+    <path d="M580 75H630V150"/>
+    <path d="M140 200V150H765V200"/>
+    <path d="M475 150V200"/>
+    <path d="M140 150H30V450H60"/>
+    <path d="M30 350H60"/>
+  </g>
+  <g fill="#c62828"><circle cx="390" cy="75" r="4"/></g>
+  <g fill="#ef6c00">
+    <circle cx="630" cy="150" r="4"/>
+    <circle cx="475" cy="150" r="4"/>
+    <circle cx="140" cy="150" r="4"/>
+    <circle cx="30" cy="350" r="4"/>
+  </g>
+  <text x="640" y="38" fill="#c62828">Battery to VM</text>
+  <text x="150" y="142" fill="#ef6c00">5 V to sensor, encoders, Nano 5V pin and driver VCC</text>
+
+  <g stroke="#1565c0" stroke-width="2">
+    <path d="M220 250H370M220 275H370M220 350H370M220 375H370M220 450H370M220 475H370"/>
+  </g>
+  <g text-anchor="end">
+    <text x="210" y="255">SDA</text><text x="210" y="280">SCL</text>
+    <text x="210" y="355">A</text><text x="210" y="380">B</text>
+    <text x="210" y="455">A</text><text x="210" y="480">B</text>
+  </g>
+  <text x="380" y="255">A4</text><text x="380" y="280">A5</text>
+  <text x="380" y="355">D2</text><text x="380" y="380">D11</text>
+  <text x="380" y="455">D3</text><text x="380" y="480">D12</text>
+
+  <g stroke="#2e7d32" stroke-width="2">
+    <path d="M580 270H690M580 303H690M580 336H690M580 369H690M580 402H690M580 435H690M580 468H690"/>
+  </g>
+  <g text-anchor="end">
+    <text x="570" y="275">D9</text><text x="570" y="308">D7</text><text x="570" y="341">D8</text><text x="570" y="374">D6</text>
+    <text x="570" y="407">D4</text><text x="570" y="440">D5</text><text x="570" y="473">D10</text>
+  </g>
+  <text x="700" y="275">PWMA</text><text x="700" y="308">AIN1</text><text x="700" y="341">AIN2</text><text x="700" y="374">STBY</text>
+  <text x="700" y="407">BIN1</text><text x="700" y="440">BIN2</text><text x="700" y="473">PWMB</text>
+  <text x="830" y="255" text-anchor="end">VM</text>
+
+  <g fill="none" stroke="#6a1b9a" stroke-width="2">
+    <path d="M735 490V540M755 490V540"/>
+    <path d="M840 430H865V540M840 400H885V540"/>
+  </g>
+  <text x="725" y="520" text-anchor="end" fill="#6a1b9a">AO1, AO2</text>
+  <text x="893" y="520" fill="#6a1b9a">BO1, BO2</text>
+
+  <text x="30" y="540" font-weight="bold">Ground</text>
+  <text x="30" y="562">Connect GND of the battery, regulator, Nano, sensor, encoders and driver together.</text>
+  <text x="30" y="584">Put a 100 uF capacitor across VM and GND, close to the driver.</text>
+</svg>
